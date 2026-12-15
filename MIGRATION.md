@@ -37,7 +37,7 @@ CORS_ORIGIN=http://localhost:5173
 PORT=5050
 
 # Notifications
-IMESSAGE_PHONE=6156046386
+IMESSAGE_PHONE=               # your phone number (iMessage alerts; now replaced by email in alerts.py)
 ```
 
 **Remove from .env:**
